@@ -35,5 +35,11 @@ recent_transactions = load_json_file('transactions.json')
 # Load purchase orders
 purchase_orders = load_json_file('purchase_orders.json')
 
+# Load restocking catalog (supplier unit cost and lead time per forecast SKU)
+restock_catalog = load_json_file('restock_catalog.json')
+
+# Restocking orders submitted at runtime; kept in memory only, reset on restart
+restock_orders = []
+
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data
