@@ -1,0 +1,11 @@
+[
+  {"item_sku": "WDG-001", "unit_cost": 12.50, "lead_time_days": 7, "supplier": "Precision Parts Co."},
+  {"item_sku": "BRG-102", "unit_cost": 34.00, "lead_time_days": 10, "supplier": "Global Bearings Ltd."},
+  {"item_sku": "GSK-203", "unit_cost": 3.75, "lead_time_days": 5, "supplier": "SealTech Supply"},
+  {"item_sku": "MTR-304", "unit_cost": 189.00, "lead_time_days": 21, "supplier": "MotionDrive Inc."},
+  {"item_sku": "FLT-405", "unit_cost": 8.20, "lead_time_days": 6, "supplier": "PureFlow Filters"},
+  {"item_sku": "VLV-506", "unit_cost": 46.90, "lead_time_days": 12, "supplier": "FlowControl Systems"},
+  {"item_sku": "PSU-501", "unit_cost": 18.99, "lead_time_days": 9, "supplier": "PowerCore Electronics"},
+  {"item_sku": "SNR-420", "unit_cost": 27.40, "lead_time_days": 14, "supplier": "SenseWorks"},
+  {"item_sku": "CTL-330", "unit_cost": 112.00, "lead_time_days": 18, "supplier": "Automata Controls"}
+]
